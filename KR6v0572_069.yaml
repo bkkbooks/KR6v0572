@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6v0572/tx/v1/juan/69
+seq: 69
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 電告全日本佛教徒衆二十六年七月自牯嶺發東京芝公園增上寺日本佛教聯合會轉全國佛徒及軍民公鑒頃中日衝突已達危迫之極點將陷中日民族於數載數十載相爭相殺卒致日本自殺遺地球至慘之禍抑懸崖勒馬速停一切軍事行動從平等外交以尋諒解途徑使中日民族終獲真正攜手開人類大同之運唯在日本之能繫鈴解鈴與否而判吾知日本佛教多優秀之士且人民過半數為佛教信徒此正宜大啓慈心慧眼以之自救救人時矣惟貴會審察施行並電復為幸太虛叩詵見海刊十八卷八期
+  hash: sha256:1809e74f80fc859813b8168285e0ced693be2c0d97a4fa4251adce74bfa8698a
+  markers:
+  - {type: 'cbeta:juan-start', offset: 0, content: '', id: KR6v0572_TX_069-juan-start, juan_n: 069}
+  - {type: 其他, offset: 0, content: 電告全日本佛教徒眾, id: KR6v0572_TX_069-mulu-1, level: '1'}
+metadata:
+  title: 太虛大師全書．第十五編　時論
+  edition:
+    short: tx
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/TX/TX24/TX24n0015.xml
+    old_id: TX24n0015
+hash: sha256:6ac0a406ce80bb88e0228a675e2d12a80786205129e89e0faaa72612c4a596a4

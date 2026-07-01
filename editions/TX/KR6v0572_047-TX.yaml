@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6v0572/tx/v1/juan/47
+seq: 47
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 反侵略要有堅強力量三十年一月作從民國二十年日本在中國東北開始侵略以來引起侵略國各種侵略行動到去年可算已達到了侵略的最高潮一如今年轉為侵略熱燄的逐漸低降我想中國被侵略十整年的九一八紀念前當可普遍解除了各個侵略的武裝慶祝反侵略的大成功但反侵略的成功不是容易的必須要有堅強的力量看那些抵抗意志不強的國家自阿比西尼亞以至法蘭西不已纍纍的滅亡了嗎中國全國民眾在賢明的領袖統率指揮下以堅強而不屈不撓的力量站在反侵略的最前線由最先的被侵略國將成為最成功的反侵略國了繼中國而起的則為由法國之亡而大大覺悟的英國表現了堅強的抵抗力量數月來美國從援助中英而吐出反侵略的萬丈光芒尤足為今年轉入反侵略階段的決定因素漸漸形成中英美大聯合的反侵略堅強力量反侵略的堅強力量就是菩薩的慈悲與金剛的勇猛在今日世界人類實踐實行中的表現見海刊二十二卷五期
+  hash: sha256:7e0c65b1887f7ef6edde900bbead2ade053d2b958c10c641e2691f5368de478b
+  markers:
+  - {type: 'cbeta:juan-start', offset: 0, content: '', id: KR6v0572_TX_047-juan-start, juan_n: '047'}
+  - {type: 其他, offset: 0, content: 反侵略要有堅強力量, id: KR6v0572_TX_047-mulu-1, level: '1'}
+metadata:
+  title: 太虛大師全書．第十五編　時論
+  edition:
+    short: tx
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/TX/TX24/TX24n0015.xml
+    old_id: TX24n0015
+hash: sha256:b7a64b239a1be042318e9bfa0acd23c3dac1b4b0d29e2c24f7abc4d8cef1d312

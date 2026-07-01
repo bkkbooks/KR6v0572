@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6v0572/tx/v1/juan/63
+seq: 63
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 救西洋之亂即救世界之亂今世界之亂源皆起於西洋之亂救西洋之亂即救世界之亂然救之者雖在東方文化共通之仁德若非先由智仁勇俱極發達之佛教以極深博精確之理智及最猛摯堅毅之誠勇殆不能調伏其野性不馴的學能之智與血氣之勇而服此東方慈忍仁義之藥以愈其狂易之劇病也故當首由佛教組織為超出國家之遍於世界的國際團體將大悲為根本的佛教之智勇顯然開示於彼使心折乎以仁為本之智勇然後能捨其逞強之智鬥狠之勇而一一同進於國際之組織以組成全人類之世界和樂國海刊二十九五卷期
+  hash: sha256:60d951efd4ea4543c2a8cdcad7d9a7df5146af2f15784fa9ae2036ad5fe06c7e
+  markers:
+  - {type: 'cbeta:juan-start', offset: 0, content: '', id: KR6v0572_TX_063-juan-start, juan_n: '063'}
+  - {type: 其他, offset: 0, content: 救西洋之亂即救世界之亂, id: KR6v0572_TX_063-mulu-1, level: '1'}
+metadata:
+  title: 太虛大師全書．第十五編　時論
+  edition:
+    short: tx
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/TX/TX24/TX24n0015.xml
+    old_id: TX24n0015
+hash: sha256:aa36266ebc4fce3375198fd49d4e4ca712164a9f9aca28ac660ad5e8e204556f

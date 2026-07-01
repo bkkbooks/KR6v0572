@@ -1,0 +1,49 @@
+canonical_identifier: bkk:krp/KR6v0572/TX/v1/markers/69
+seq: 69
+markers:
+  front: []
+  body:
+  - {type: page-break, offset: 0, content: '', id: KR6v0572_TX_069-b336a, ed: TX, 'n': b336a, source_xml_id: TX24.0015.b336a}
+  - {type: line-break, offset: 0, content: '', id: KR6v0572_TX_069-b336a01, ed: TX, 'n': b336a01}
+  - {type: line-break, offset: 9, content: '', id: KR6v0572_TX_069-b336a02, ed: TX, 'n': b336a02}
+  - {type: xml-element, offset: 9, content: '', id: KR6v0572_TX_069-bkkxmlele1, name: byline, role: open, attrs: {'cb:type': other}}
+  - {type: punctuation, offset: 9, content: —, id: KR6v0572_TX_069-bkkpn1}
+  - {type: punctuation, offset: 9, content: —, id: KR6v0572_TX_069-bkkpn2}
+  - {type: punctuation, offset: 19, content: —, id: KR6v0572_TX_069-bkkpn3}
+  - {type: punctuation, offset: 19, content: —, id: KR6v0572_TX_069-bkkpn4}
+  - {type: xml-element, offset: 19, content: '', id: KR6v0572_TX_069-bkkxmlele2, name: byline, role: close, attrs: {'cb:type': other}}
+  - {type: line-break, offset: 19, content: '', id: KR6v0572_TX_069-b336a03, ed: TX, 'n': b336a03}
+  - {type: xml-element, offset: 19, content: '', id: pTX24pb336a0301, name: p, role: open, attrs: {'xml:id': pTX24pb336a0301, style: 'margin-left:0em;text-indent:2em'}}
+  - {type: punctuation, offset: 44, content: ：, id: KR6v0572_TX_069-bkkpn5}
+  - {type: line-break, offset: 53, content: '', id: KR6v0572_TX_069-b336a04, ed: TX, 'n': b336a04}
+  - {type: punctuation, offset: 56, content: ，, id: KR6v0572_TX_069-bkkpn6}
+  - {type: punctuation, offset: 72, content: ，, id: KR6v0572_TX_069-bkkpn7}
+  - {type: punctuation, offset: 78, content: ，, id: KR6v0572_TX_069-bkkpn8}
+  - {type: punctuation, offset: 85, content: ！, id: KR6v0572_TX_069-bkkpn9}
+  - {type: line-break, offset: 86, content: '', id: KR6v0572_TX_069-b336a05, ed: TX, 'n': b336a05}
+  - {type: punctuation, offset: 90, content: ，, id: KR6v0572_TX_069-bkkpn10}
+  - {type: punctuation, offset: 98, content: ，, id: KR6v0572_TX_069-bkkpn11}
+  - {type: punctuation, offset: 109, content: ，, id: KR6v0572_TX_069-bkkpn12}
+  - {type: line-break, offset: 120, content: '', id: KR6v0572_TX_069-b336a06, ed: TX, 'n': b336a06}
+  - {type: punctuation, offset: 120, content: ，, id: KR6v0572_TX_069-bkkpn13}
+  - {type: punctuation, offset: 127, content: ，, id: KR6v0572_TX_069-bkkpn14}
+  - {type: punctuation, offset: 141, content: ！, id: KR6v0572_TX_069-bkkpn15}
+  - {type: punctuation, offset: 152, content: ，, id: KR6v0572_TX_069-bkkpn16}
+  - {type: line-break, offset: 153, content: '', id: KR6v0572_TX_069-b336a07, ed: TX, 'n': b336a07}
+  - {type: punctuation, offset: 163, content: ，, id: KR6v0572_TX_069-bkkpn17}
+  - {type: punctuation, offset: 172, content: ，, id: KR6v0572_TX_069-bkkpn18}
+  - {type: punctuation, offset: 180, content: ！, id: KR6v0572_TX_069-bkkpn19}
+  - {type: line-break, offset: 187, content: '', id: KR6v0572_TX_069-b336a08, ed: TX, 'n': b336a08}
+  - {type: punctuation, offset: 187, content: ，, id: KR6v0572_TX_069-bkkpn20}
+  - {type: punctuation, offset: 192, content: 。, id: KR6v0572_TX_069-bkkpn21}
+  - {type: xml-element, offset: 192, content: '', id: pTX24pb336a0301_end, name: p, role: close, attrs: {'xml:id': pTX24pb336a0301, style: 'margin-left:0em;text-indent:2em'}}
+  - {type: xml-element, offset: 192, content: '', id: KR6v0572_TX_069-bkkxmlele3, name: byline, role: open, attrs: {'cb:type': other}}
+  - {type: punctuation, offset: 195, content: 、, id: KR6v0572_TX_069-bkkpn22}
+  - {type: punctuation, offset: 196, content: 。, id: KR6v0572_TX_069-bkkpn23}
+  - {type: xml-element, offset: 196, content: '', id: KR6v0572_TX_069-bkkxmlele4, name: byline, role: close, attrs: {'cb:type': other}}
+  - {type: xml-element, offset: 196, content: '', id: KR6v0572_TX_069-bkkxmlele5, name: byline, role: open, attrs: {'cb:type': other}}
+  - {type: punctuation, offset: 196, content: （, id: KR6v0572_TX_069-bkkpn24}
+  - {type: punctuation, offset: 204, content: ）, id: KR6v0572_TX_069-bkkpn25}
+  - {type: xml-element, offset: 204, content: '', id: KR6v0572_TX_069-bkkxmlele6, name: byline, role: close, attrs: {'cb:type': other}}
+  back: []
+hash: sha256:ad0b5b2ae1ef275d869c015aff274b037e9c28b2ef11b5090f29bb6b1f5e7039
