@@ -58,13 +58,11 @@ markers:
   - {type: punctuation, offset: 224, content: ，, id: KR6v0572_TX_001-bkkpn40}
   - {type: punctuation, offset: 228, content: 、, id: KR6v0572_TX_001-bkkpn41}
   - {type: punctuation, offset: 230, content: 、, id: KR6v0572_TX_001-bkkpn42}
-  - {type: substitution, offset: 231, original: 婬, replacement: 淫, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1138}}
   - {type: punctuation, offset: 232, content: 、, id: KR6v0572_TX_001-bkkpn43}
   - {type: punctuation, offset: 236, content: ，, id: KR6v0572_TX_001-bkkpn44}
   - {type: line-break, offset: 236, content: '', id: KR6v0572_TX_001-b001a10, ed: TX, 'n': b001a10}
   - {type: punctuation, offset: 242, content: ，, id: KR6v0572_TX_001-bkkpn45}
   - {type: punctuation, offset: 249, content: ，, id: KR6v0572_TX_001-bkkpn46}
-  - {type: substitution, offset: 257, original: 倖, replacement: 幸, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0464}}
   - {type: punctuation, offset: 259, content: ，, id: KR6v0572_TX_001-bkkpn47}
   - {type: line-break, offset: 270, content: '', id: KR6v0572_TX_001-b001a11, ed: TX, 'n': b001a11}
   - {type: punctuation, offset: 274, content: ，, id: KR6v0572_TX_001-bkkpn48}
@@ -95,7 +93,6 @@ markers:
   - {type: punctuation, offset: 379, content: ，, id: KR6v0572_TX_001-bkkpn69}
   - {type: punctuation, offset: 383, content: ，, id: KR6v0572_TX_001-bkkpn70}
   - {type: line-break, offset: 395, content: '', id: KR6v0572_TX_001-b002a04, ed: TX, 'n': b002a04}
-  - {type: substitution, offset: 395, original: 卹, replacement: 恤, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0815}}
   - {type: punctuation, offset: 396, content: ，, id: KR6v0572_TX_001-bkkpn71}
   - {type: punctuation, offset: 410, content: ！, id: KR6v0572_TX_001-bkkpn72}
   - {type: punctuation, offset: 420, content: ，, id: KR6v0572_TX_001-bkkpn73}
@@ -207,7 +204,6 @@ markers:
   - {type: punctuation, offset: 977, content: ，, id: KR6v0572_TX_001-bkkpn160}
   - {type: punctuation, offset: 985, content: ，, id: KR6v0572_TX_001-bkkpn161}
   - {type: punctuation, offset: 992, content: 。, id: KR6v0572_TX_001-bkkpn162}
-  - {type: substitution, offset: 994, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
   - {type: punctuation, offset: 996, content: ，, id: KR6v0572_TX_001-bkkpn163}
   - {type: punctuation, offset: 1000, content: ，, id: KR6v0572_TX_001-bkkpn164}
   - {type: line-break, offset: 1004, content: '', id: KR6v0572_TX_001-b003a11, ed: TX, 'n': b003a11}
@@ -229,7 +225,6 @@ markers:
   - {type: line-break, offset: 1049, content: '', id: KR6v0572_TX_001-b004a01, ed: TX, 'n': b004a01}
   - {type: xml-element, offset: 1049, content: '', id: pTX24pb004a0101, name: p, role: open, attrs: {'xml:id': pTX24pb004a0101, style: 'margin-left:6em;text-indent:-4em'}}
   - {type: punctuation, offset: 1049, content: （, id: KR6v0572_TX_001-bkkpn173}
-  - {type: substitution, offset: 1050, original: 註, replacement: 注, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0597}}
   - {type: punctuation, offset: 1051, content: ）, id: KR6v0572_TX_001-bkkpn174}
   - {type: punctuation, offset: 1053, content: 「, id: KR6v0572_TX_001-bkkpn175}
   - {type: punctuation, offset: 1067, content: 」, id: KR6v0572_TX_001-bkkpn176}
@@ -241,4 +236,4 @@ markers:
   - {type: punctuation, offset: 1084, content: 。, id: KR6v0572_TX_001-bkkpn181}
   - {type: xml-element, offset: 1084, content: '', id: pTX24pb004a0101_end, name: p, role: close, attrs: {'xml:id': pTX24pb004a0101, style: 'margin-left:6em;text-indent:-4em'}}
   back: []
-hash: sha256:d601f057bcc11d6a80613c610007580396204abd02692965e0ae5b09c008a065
+hash: sha256:6c9c615981491ff09b6686da8943215d539d9f5e788cb47d2303a15f1a936175

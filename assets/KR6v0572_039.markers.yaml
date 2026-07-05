@@ -46,7 +46,6 @@ markers:
   - {type: line-break, offset: 248, content: '', id: KR6v0572_TX_039-b195a10, ed: TX, 'n': b195a10}
   - {type: xml-element, offset: 248, content: '', id: pTX24pb195a1001, name: p, role: open, attrs: {'xml:id': pTX24pb195a1001, style: 'margin-left:0em;text-indent:2em'}}
   - {type: punctuation, offset: 249, content: 、, id: KR6v0572_TX_039-bkkpn27}
-  - {type: substitution, offset: 256, original: 產, replacement: 産, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4555}}
   - {type: punctuation, offset: 263, content: ，, id: KR6v0572_TX_039-bkkpn28}
   - {type: punctuation, offset: 276, content: ，, id: KR6v0572_TX_039-bkkpn29}
   - {type: line-break, offset: 280, content: '', id: KR6v0572_TX_039-b195a11, ed: TX, 'n': b195a11}
@@ -124,7 +123,6 @@ markers:
   - {type: punctuation, offset: 754, content: 、, id: KR6v0572_TX_039-bkkpn82}
   - {type: punctuation, offset: 766, content: ，, id: KR6v0572_TX_039-bkkpn83}
   - {type: punctuation, offset: 779, content: ，, id: KR6v0572_TX_039-bkkpn84}
-  - {type: substitution, offset: 784, original: 予, replacement: 豫, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4465}}
   - {type: line-break, offset: 785, content: '', id: KR6v0572_TX_039-b197a04, ed: TX, 'n': b197a04}
   - {type: punctuation, offset: 791, content: ，, id: KR6v0572_TX_039-bkkpn85}
   - {type: punctuation, offset: 799, content: ，, id: KR6v0572_TX_039-bkkpn86}
@@ -147,4 +145,4 @@ markers:
   - {type: punctuation, offset: 885, content: ）, id: KR6v0572_TX_039-bkkpn96}
   - {type: xml-element, offset: 885, content: '', id: KR6v0572_TX_039-bkkxmlele4, name: byline, role: close, attrs: {'cb:type': other}}
   back: []
-hash: sha256:24ff2cc18a964a5ab761f7b7a2d4cdc0b6bc86a11e4f01f05fbec3a56b8067ab
+hash: sha256:94f61e036458c55253069b64e6296f667b262c259ffee4681df25e97fe5a34bd

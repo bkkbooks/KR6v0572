@@ -15,7 +15,6 @@ markers:
   - {type: line-break, offset: 16, content: '', id: KR6v0572_TX_019-b111a03, ed: TX, 'n': b111a03}
   - {type: xml-element, offset: 16, content: '', id: pTX24pb111a0301, name: p, role: open, attrs: {'xml:id': pTX24pb111a0301, style: 'margin-left:0em;text-indent:2em'}}
   - {type: punctuation, offset: 21, content: ，, id: KR6v0572_TX_019-bkkpn5}
-  - {type: substitution, offset: 22, original: 閱, replacement: 閲, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4561}}
   - {type: punctuation, offset: 32, content: 、, id: KR6v0572_TX_019-bkkpn6}
   - {type: punctuation, offset: 38, content: ，, id: KR6v0572_TX_019-bkkpn7}
   - {type: punctuation, offset: 43, content: 。, id: KR6v0572_TX_019-bkkpn8}
@@ -35,7 +34,6 @@ markers:
   - {type: punctuation, offset: 105, content: 『, id: KR6v0572_TX_019-bkkpn17}
   - {type: punctuation, offset: 115, content: ，, id: KR6v0572_TX_019-bkkpn18}
   - {type: punctuation, offset: 121, content: ，, id: KR6v0572_TX_019-bkkpn19}
-  - {type: substitution, offset: 124, original: 鉅, replacement: 巨, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0038}}
   - {type: punctuation, offset: 125, content: ，, id: KR6v0572_TX_019-bkkpn20}
   - {type: punctuation, offset: 129, content: 』, id: KR6v0572_TX_019-bkkpn21}
   - {type: line-break, offset: 131, content: '', id: KR6v0572_TX_019-b111a07, ed: TX, 'n': b111a07}
@@ -122,4 +120,4 @@ markers:
   - {type: punctuation, offset: 527, content: ）, id: KR6v0572_TX_019-bkkpn79}
   - {type: xml-element, offset: 527, content: '', id: KR6v0572_TX_019-bkkxmlele4, name: byline, role: close, attrs: {'cb:type': other}}
   back: []
-hash: sha256:033140bc115b3fe67786e1ae1ae25789f2467d9fe2f1314ac178c04c739cd72a
+hash: sha256:ae93b9d7fd08e6bccdcaeb2be6f99538ce4b016f0a301be9b18ff4070a140573

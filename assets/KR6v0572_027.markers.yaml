@@ -76,7 +76,6 @@ markers:
   - {type: line-break, offset: 356, content: '', id: KR6v0572_TX_027-b147a04, ed: TX, 'n': b147a04}
   - {type: xml-element, offset: 356, content: '', id: pTX24pb147a0401, name: p, role: open, attrs: {'xml:id': pTX24pb147a0401, style: 'margin-left:0em;text-indent:2em'}}
   - {type: punctuation, offset: 359, content: 、, id: KR6v0572_TX_027-bkkpn49}
-  - {type: substitution, offset: 366, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
   - {type: punctuation, offset: 373, content: ，, id: KR6v0572_TX_027-bkkpn50}
   - {type: punctuation, offset: 383, content: ，, id: KR6v0572_TX_027-bkkpn51}
   - {type: line-break, offset: 388, content: '', id: KR6v0572_TX_027-b147a05, ed: TX, 'n': b147a05}
@@ -96,7 +95,6 @@ markers:
   - {type: punctuation, offset: 453, content: ，, id: KR6v0572_TX_027-bkkpn63}
   - {type: punctuation, offset: 463, content: ，, id: KR6v0572_TX_027-bkkpn64}
   - {type: punctuation, offset: 477, content: ，, id: KR6v0572_TX_027-bkkpn65}
-  - {type: substitution, offset: 480, original: 澈, replacement: 徹, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3895}}
   - {type: line-break, offset: 485, content: '', id: KR6v0572_TX_027-b147a08, ed: TX, 'n': b147a08}
   - {type: punctuation, offset: 486, content: 。, id: KR6v0572_TX_027-bkkpn66}
   - {type: punctuation, offset: 492, content: 、, id: KR6v0572_TX_027-bkkpn67}
@@ -143,4 +141,4 @@ markers:
   - {type: punctuation, offset: 727, content: ）, id: KR6v0572_TX_027-bkkpn96}
   - {type: xml-element, offset: 727, content: '', id: KR6v0572_TX_027-bkkxmlele4, name: byline, role: close, attrs: {'cb:type': other}}
   back: []
-hash: sha256:f5d4b189e7c8d567a86d05ed8d9595b9ad612869e73f0a53894fe415f4880c4f
+hash: sha256:9b7f2a57409f11ff65769f5bcc55575c25d550b0391845d40cd423082252e064

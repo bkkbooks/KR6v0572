@@ -69,8 +69,6 @@ markers:
   - {type: line-break, offset: 275, content: '', id: KR6v0572_TX_040-b198a11, ed: TX, 'n': b198a11}
   - {type: punctuation, offset: 283, content: ，, id: KR6v0572_TX_040-bkkpn50}
   - {type: punctuation, offset: 290, content: 。, id: KR6v0572_TX_040-bkkpn51}
-  - {type: substitution, offset: 292, original: 閱, replacement: 閲, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4561}}
-  - {type: substitution, offset: 295, original: 週, replacement: 周, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0563}}
   - {type: punctuation, offset: 296, content: ，, id: KR6v0572_TX_040-bkkpn52}
   - {type: punctuation, offset: 302, content: ，, id: KR6v0572_TX_040-bkkpn53}
   - {type: page-break, offset: 308, content: '', id: KR6v0572_TX_040-b199a, ed: TX, 'n': b199a, source_xml_id: TX24.0015.b199a}
@@ -121,7 +119,6 @@ markers:
   - {type: punctuation, offset: 552, content: ，, id: KR6v0572_TX_040-bkkpn87}
   - {type: punctuation, offset: 559, content: ，, id: KR6v0572_TX_040-bkkpn88}
   - {type: punctuation, offset: 566, content: ，, id: KR6v0572_TX_040-bkkpn89}
-  - {type: substitution, offset: 575, original: 愉, replacement: 愈, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3915}}
   - {type: punctuation, offset: 577, content: ，, id: KR6v0572_TX_040-bkkpn90}
   - {type: line-break, offset: 582, content: '', id: KR6v0572_TX_040-b199a10, ed: TX, 'n': b199a10}
   - {type: punctuation, offset: 592, content: 。, id: KR6v0572_TX_040-bkkpn91}
@@ -139,4 +136,4 @@ markers:
   - {type: punctuation, offset: 657, content: ）, id: KR6v0572_TX_040-bkkpn99}
   - {type: xml-element, offset: 657, content: '', id: KR6v0572_TX_040-bkkxmlele4, name: byline, role: close, attrs: {'cb:type': other}}
   back: []
-hash: sha256:b398fe1a677a76d515f8214d96353b0ca3582c9ffa88ca2fcb9e720541eda776
+hash: sha256:ec61b22bbe1dca7248891f99e40bda17286954f55115bc16294241b4ee3f58de
